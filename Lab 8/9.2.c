@@ -213,7 +213,7 @@ int main() {
                 exit(0);
 
             default:
-                printf("Invalid choice.");
+                printf("please enter the valid number .");
         }
     }
 
