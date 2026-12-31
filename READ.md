@@ -13,3 +13,5 @@ Algorithms lab programs written in C.
 - Practice DSA
 - Improve problem-solving skills
 - Track my coding progress
+- ## Topics Covered
+- Data Structures using C
