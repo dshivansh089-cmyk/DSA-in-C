@@ -15,3 +15,5 @@ Algorithms lab programs written in C.
 - Track my coding progress
 - ## Topics Covered
 - Data Structures using C
+## Purpose
+This repository contains my DSA learning journey in C.
