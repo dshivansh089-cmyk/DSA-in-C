@@ -18,4 +18,5 @@ Algorithms lab programs written in C.
 ## Purpose
 This repository contains my DSA learning journey in C.
 ## Practice
-Learning GitHub collaboration.
+## Practice
+Learning GitHub collaboration and Git branches.
