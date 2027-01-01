@@ -17,3 +17,5 @@ Algorithms lab programs written in C.
 - Data Structures using C
 ## Purpose
 This repository contains my DSA learning journey in C.
+## Practice
+Learning GitHub collaboration.
